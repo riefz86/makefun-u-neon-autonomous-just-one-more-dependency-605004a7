@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "I swear it's the last one: a package to pad a string, maintained by a guy who vanished in 2019, bringing 400 friends and one critical CVE."
+ENTRY = "Just one more: a 3-line pad-string package, abandoned in 2019, dragging in 400 friends and a critical CVE I now call family."
 
 
 def main() -> None:
